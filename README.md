@@ -1,1 +1,7 @@
-I make mods and small tools, usually to fix something that bugged me. A few of my mods are up on [Nexus Mods](https://www.nexusmods.com/profile/RockAndRollAndStone), where they've been downloaded around 3,000 times.
+I make mods and small tools, usually to fix something that bugged me.
+
+<p align="center">
+  <a href="https://www.nexusmods.com/profile/RockAndRollAndStone">
+    <img src="https://i.imgur.com/1mXsBlu.png" alt="Nexus Mods Profile" width="550">
+  </a>
+</p>
