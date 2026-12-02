@@ -6,13 +6,9 @@ Recently that's meant tools for the job search. jobstatus, pinned below, reads m
   <img src="https://skillicons.dev/icons?i=ts,js,java,py,react,angular,spring,nodejs,aws,docker,terraform,postgres&perline=12" alt="Tech stack" />
 </p>
 
-<br>
-
 ---
 
-<br>
-
-I also make game mods, which means working inside software I didn't write and don't have the source for. You can find them on Nexus Mods:
+I also make game mods, working inside software I didn't write and don't have the source for. You can find them on Nexus Mods:
 
 <p align="center">
   <a href="https://www.nexusmods.com/profile/RockAndRollAndStone">
