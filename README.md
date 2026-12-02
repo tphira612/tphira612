@@ -12,6 +12,6 @@ I also make game mods, working inside software I didn't write and don't have the
 
 <p align="center">
   <a href="https://www.nexusmods.com/profile/RockAndRollAndStone">
-    <img src="https://i.imgur.com/1mXsBlu.png" alt="Nexus Mods Profile" width="550">
+    <img src="https://i.imgur.com/1mXsBlu.png" alt="Nexus Mods Profile" width="400">
   </a>
 </p>
