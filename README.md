@@ -8,7 +8,7 @@ Recently that's meant tools for the job search. jobstatus, pinned below, reads m
 
 ---
 
-I also make game mods. You can find them on Nexus Mods:
+<p align="center">I also make game mods. You can find them on Nexus Mods:</p>
 
 <p align="center">
   <a href="https://www.nexusmods.com/profile/RockAndRollAndStone">
